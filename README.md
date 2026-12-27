@@ -19,4 +19,4 @@ End-to-end **manual testing** and **Agile/Scrum defect management** performed on
 
 ## Screenshots
 ![Jira Summary Dashboard](jira-summary-dashboard.png)
-![Jira Work Items List](screen%20shot/Screenshot%202026-12-27%20225017.png)
+![Jira Work Items List](jira-work-items-list.png)
